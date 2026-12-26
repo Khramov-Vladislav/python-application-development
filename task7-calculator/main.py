@@ -1,0 +1,6 @@
+"""Точка входа: запуск интерактивного калькулятора."""
+
+from calculator.cli import main
+
+if __name__ == "__main__":
+    main()
